@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bubu ❤️ Dudu</title>
+
+  <style>
+  body {
+    text-align: center;
+    font-family: Arial;
+    background: #ffe6f0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+    h1 {
+      margin-top: 50px;
+      color: #ff4d6d;
+    }
+
+    #yesBtn, #noBtn {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    #yesBtn {
+      background-color: green;
+      color: white;
+      transition: 0.3s;
+    }
+
+    #noBtn {
+      background-color: red;
+      color: white;
+      position: absolute;
+    }
+
+    img {
+      width: 200px;
+      margin-top: 20px;
+    }
+
+    /* 💖 Floating Hearts */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      font-size: 20px;
+      color: red;
+      animation: floatUp 5s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    /* 💍 Final Screen */
+    #finalScreen {
+    display: none;
+    width: 100%;
+    min-height: 100vh;
+    background: #ffccdd;
+    padding: 20px;
+    padding-bottom: 100px;
+    box-sizing: border-box;
+    text-align: center;
+} 
+#finalScreen {
+    position: relative;
+    z-index: 2;
+}
+.heart {
+    z-index: 1;
+}
+
+    #finalText {
+      font-size: 40px;
+      color: #ff0066;
+      animation: zoomIn 2s ease;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1 id="question">Will you accept my apology? ❤️🥺</h1>
+
+<a href="https://ibb.co/v6BKtjbH">
+<img src="https://i.ibb.co/B5PS1Cmt/Screenshot-2026-07-02-190831.png" alt="Screenshot-2026-07-02-190831" border="0"></a>
+<br><br>
+
+<button id="yesBtn">Yes 💚</button>
+<button id="noBtn">No ❤️</button>
+
+<!-- 💍 Final Proposal Screen -->
+<div id="finalScreen">
+
+  <p id="finalText" style="font-size: 20px; text-align: center; line-height: 1.8;">சூர்யா, நான் உன் மனசை கஷ்டப்படுத்தியிருந்தால் உண்மையாகவே ரொம்ப மன்னிப்பு கேட்டுக்கொள்கிறேன். உன்னை காயப்படுத்த வேண்டும் என்று எனக்கு ஒரு நிமிடம்கூட நினைப்பு இல்லை. நான் செய்த தவறு எனக்கு புரிகிறது. என்னை மன்னித்துவிடு. உன் நம்பிக்கையும் அன்பும் எனக்கு மிகவும் முக்கியம். இனிமேல் இப்படிப்பட்ட தவறு நடக்காமல் பார்த்துக்கொள்கிறேன். உன் மனதில் எனக்கு ஒரு இடம் கொடுத்து, ஒரே ஒரு முறை என்னை மன்னித்துவிடு. நான் உன்னை மனதார நேசிக்கிறேன்.</p>
+  <p id="finalText" style="font-size: 20px; text-align: center; line-height: 1.8;">சூர்யா, நீ என்னிடம் பேசாமல் இருப்பது எனக்கு ரொம்ப கஷ்டமாக இருக்கிறது. உன் சிரிப்பும், உன் பேச்சும் எனக்கு மிகவும் நினைவாக இருக்கிறது. நான் செய்த தவறுக்கு மனதார மன்னிப்பு கேட்டுக்கொள்கிறேன். உன்னை இழக்க நான் விரும்பவில்லை. ஒரே ஒரு முறை என்னைப் புரிந்துகொண்டு மன்னித்துவிடு. உன் சந்தோஷம்தான் எனக்கு முக்கியம். என் மனம் முழுவதும் உன்னிடம்தான் இருக்கிறது.
+</p>
+
+<P id="finalText" style="font-size: 20px; text-align: center; line-height: 1.8;"> நீ சின்னதா ஒரு வார்த்தை கூட கோபமா பேசினாலும் எனக்கு ரொம்ப கஷ்டமா இருக்கு. அதையே நினைச்சு நினைச்சு ரொம்ப வருத்தப்படுறேன். என்னால அதைத் தாங்கிக்கவே முடியல. தயவுசெய்து என்னிடம் மட்டும் ஹார்ஷா பேசாதே. 🥺🙏
+
+</P>
+  
+  <h1 id="finalText">I LOVE YOU ALWAYS 💖🫂</h1>
+
+  <P id="finalText" style="font-size: 24px; text-align: center; line-height: 1.8;">என் உயிர் இருக்கும் வரை, உனக்காக மட்டுமே வாழ வேண்டும் என்பதுதான் என் ஆசை ❤️🫂</P>
+  <h1 id="finalText">I AM SORRY SURYA</h1>
+</div>
+
+<script>
+let count = 0;
+
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const question = document.getElementById("question");
+const finalScreen = document.getElementById("finalScreen");
+
+yesBtn.addEventListener("click", () => {
+  count++;
+  yesBtn.style.transform = `scale(${1 + count * 0.3})`;
+
+  if (count == 1) {
+    question.innerText = "❤️🥺 I'm really sorry. I never want to hurt you again. Please forgive me. ❤️🙏";
+  } 
+  else if (count == 2) {
+    question.innerText = "🥺 Are you sure? ❤️";
+  } 
+ else if (count == 3) {
+
+    question.style.display = "none";
+    document.querySelector("a").style.display = "none";
+    yesBtn.style.display = "none";
+    noBtn.style.display = "none";
+
+    finalScreen.style.display = "block";
+
+    window.scrollTo(0,0);
+}
+});
+
+// ❌ No button runs away
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * window.innerWidth;
+  const y = Math.random() * window.innerHeight;
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+// 💖 Floating hearts
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerText = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 5000);
+}
+
+setInterval(createHeart, 300);
+
+</script>
+
+</body>
+</html>
